@@ -12,8 +12,10 @@ Si bien todo software es probado de una u otra manera, una de las posibles forma
 
 ## Dinámica propuesta 
 
-1) Ir programamando en `function fizzBuzz(number) {...}` a la _manera tradicional_, obviando la `function test() {...}` y usando la opción `RUN` y el testing exploratorio de cada paso. Destacar coste y propensión a errores, extrapolando a un ejemplo real.
+1) Usar la teécnica de _mob programming_
 
-2) Mismo ejercico a través de TDD, utilizando la `function test() {...}`. Destacar qué los test son automatizables y detectan regresiones.
+2) Empezar programando la `function fizzBuzz(number) {...}` a la _manera tradicional_, obviando la `function test() {...}` y usando la opción `RUN` y el testing exploratorio de cada paso. Destacar coste y propensión a errores de esta aproximación, extrapolando a un ejemplo real (ej: regresiones).
+
+3) Mismo ejercicio a través de TDD, utilizando la `function test() {...}`. Destacar qué los test, una vez programados, son automatizables, sin intervemción humana y permiten detectar regresiones.
 
 
